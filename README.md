@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Yukiyaiba
 - 👀 I’m interested in ... Game making
-- 🌱 I’m currently learning ... Github
+- 🌱 I’m currently learning ... Github and coding
 
 <!---
 Yukiyaiba/Yukiyaiba is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
